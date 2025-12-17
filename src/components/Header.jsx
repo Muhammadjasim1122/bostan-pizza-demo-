@@ -22,10 +22,8 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity" onClick={closeMenu}>
-            <img src={logo} alt="Bostan Pizza Plus Logo" className="h-12 w-auto" />
+            <img src={logo} alt="Bostan Pizza Plus Logo" className="h-20 w-auto" />
             <div className="hidden sm:block">
-              <h1 className="text-xl font-bold text-white leading-tight">Bostan Pizza</h1>
-              <p className="text-sm font-semibold text-orange-500 leading-tight">PLUS</p>
             </div>
           </Link>
 
